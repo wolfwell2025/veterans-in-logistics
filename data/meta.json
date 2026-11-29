@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-28T11:46:04+00:00",
- "total_jobs": 1818,
+ "updated_at": "2026-11-29T11:53:13+00:00",
+ "total_jobs": 1830,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -16,38 +16,44 @@
    "segment": "broker / managed transportation",
    "ats": "workday",
    "ok": true,
-   "reported_total": 352,
-   "fetched": 352,
-   "listed": 263,
-   "duplicates_removed": 63,
+   "reported_total": 351,
+   "fetched": 351,
+   "listed": 264,
+   "duplicates_removed": 61,
    "non_us_removed": 26
   },
   {
    "employer": "J.B. Hunt",
    "segment": "carrier / intermodal / brokerage",
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "reported_total": 405,
+   "fetched": 405,
    "listed": 354,
-   "carried_over": true
+   "duplicates_removed": 49,
+   "non_us_removed": 2
   },
   {
    "employer": "Werner Enterprises",
    "segment": "truckload carrier",
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "listed": 114,
-   "carried_over": true
+   "ok": true,
+   "reported_total": 121,
+   "fetched": 121,
+   "listed": 112,
+   "duplicates_removed": 9,
+   "non_us_removed": 0
   },
   {
    "employer": "Old Dominion Freight Line",
    "segment": "LTL carrier",
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "listed": 175,
-   "carried_over": true
+   "ok": true,
+   "reported_total": 176,
+   "fetched": 176,
+   "listed": 173,
+   "duplicates_removed": 3,
+   "non_us_removed": 0
   },
   {
    "employer": "Ryder",
@@ -85,9 +91,9 @@
    "segment": "freight forwarder / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 209,
-   "fetched": 209,
-   "listed": 75,
+   "reported_total": 207,
+   "fetched": 207,
+   "listed": 73,
    "duplicates_removed": 2,
    "non_us_removed": 132
   },
@@ -129,11 +135,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 296,
-   "fetched": 296,
-   "listed": 175,
+   "reported_total": 317,
+   "fetched": 317,
+   "listed": 192,
    "duplicates_removed": 17,
-   "non_us_removed": 104
+   "non_us_removed": 108
   },
   {
    "employer": "Arrive Logistics",
@@ -170,14 +176,14 @@
   }
  ],
  "categories": {
-  "warehouse_dock": 113,
   "dispatch_operations": 206,
+  "warehouse_dock": 113,
+  "maintenance_technician": 226,
   "other": 224,
   "management": 456,
-  "brokerage_sales": 387,
-  "maintenance_technician": 221,
-  "driving_cdl": 58,
-  "tech_data": 153
+  "brokerage_sales": 392,
+  "driving_cdl": 57,
+  "tech_data": 156
  },
  "category_labels": {
   "driving_cdl": "Driving / CDL",
@@ -189,8 +195,8 @@
   "management": "Management",
   "other": "Other"
  },
- "cdl_jobs": 53,
- "remote_jobs": 253,
- "feeds_failed": 5,
+ "cdl_jobs": 52,
+ "remote_jobs": 268,
+ "feeds_failed": 2,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
