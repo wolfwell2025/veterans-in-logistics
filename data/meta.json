@@ -1,38 +1,36 @@
 {
- "updated_at": "2026-11-30T11:54:35+00:00",
- "total_jobs": 1823,
+ "updated_at": "2026-12-01T11:45:54+00:00",
+ "total_jobs": 1825,
  "employers": [
   {
    "employer": "C.H. Robinson",
    "segment": "3PL / broker",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 151,
-   "fetched": 151,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 112,
-   "duplicates_removed": 3,
-   "non_us_removed": 36
+   "carried_over": true
   },
   {
    "employer": "RXO",
    "segment": "broker / managed transportation",
    "ats": "workday",
    "ok": true,
-   "reported_total": 347,
-   "fetched": 347,
-   "listed": 264,
-   "duplicates_removed": 61,
-   "non_us_removed": 22
+   "reported_total": 344,
+   "fetched": 344,
+   "listed": 261,
+   "duplicates_removed": 60,
+   "non_us_removed": 23
   },
   {
    "employer": "J.B. Hunt",
    "segment": "carrier / intermodal / brokerage",
    "ats": "workday",
    "ok": true,
-   "reported_total": 404,
-   "fetched": 404,
-   "listed": 353,
-   "duplicates_removed": 49,
+   "reported_total": 407,
+   "fetched": 407,
+   "listed": 354,
+   "duplicates_removed": 51,
    "non_us_removed": 2
   },
   {
@@ -40,9 +38,9 @@
    "segment": "truckload carrier",
    "ats": "workday",
    "ok": true,
-   "reported_total": 121,
-   "fetched": 121,
-   "listed": 112,
+   "reported_total": 117,
+   "fetched": 117,
+   "listed": 108,
    "duplicates_removed": 9,
    "non_us_removed": 0
   },
@@ -50,10 +48,12 @@
    "employer": "Old Dominion Freight Line",
    "segment": "LTL carrier",
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "listed": 173,
-   "carried_over": true
+   "ok": true,
+   "reported_total": 171,
+   "fetched": 171,
+   "listed": 168,
+   "duplicates_removed": 3,
+   "non_us_removed": 0
   },
   {
    "employer": "Ryder",
@@ -80,31 +80,31 @@
    "segment": "digital broker / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 76,
-   "fetched": 76,
-   "listed": 53,
+   "reported_total": 82,
+   "fetched": 82,
+   "listed": 62,
    "duplicates_removed": 0,
-   "non_us_removed": 23
+   "non_us_removed": 20
   },
   {
    "employer": "Flexport",
    "segment": "freight forwarder / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 207,
-   "fetched": 207,
-   "listed": 73,
+   "reported_total": 209,
+   "fetched": 209,
+   "listed": 76,
    "duplicates_removed": 2,
-   "non_us_removed": 132
+   "non_us_removed": 131
   },
   {
    "employer": "Motive",
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 190,
-   "fetched": 190,
-   "listed": 91,
+   "reported_total": 192,
+   "fetched": 192,
+   "listed": 93,
    "duplicates_removed": 5,
    "non_us_removed": 94
   },
@@ -113,42 +113,42 @@
    "segment": "freight visibility tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 15,
-   "fetched": 15,
+   "reported_total": 14,
+   "fetched": 14,
    "listed": 5,
    "duplicates_removed": 0,
-   "non_us_removed": 10
+   "non_us_removed": 9
   },
   {
    "employer": "FourKites",
    "segment": "freight visibility tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 11,
-   "fetched": 11,
+   "reported_total": 9,
+   "fetched": 9,
    "listed": 6,
    "duplicates_removed": 0,
-   "non_us_removed": 5
+   "non_us_removed": 3
   },
   {
    "employer": "Samsara",
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 314,
-   "fetched": 314,
-   "listed": 186,
-   "duplicates_removed": 17,
-   "non_us_removed": 111
+   "reported_total": 307,
+   "fetched": 307,
+   "listed": 182,
+   "duplicates_removed": 16,
+   "non_us_removed": 109
   },
   {
    "employer": "Arrive Logistics",
    "segment": "broker",
    "ats": "lever",
    "ok": true,
-   "reported_total": 57,
-   "fetched": 57,
-   "listed": 52,
+   "reported_total": 60,
+   "fetched": 60,
+   "listed": 55,
    "duplicates_removed": 0,
    "non_us_removed": 5
   },
@@ -176,14 +176,14 @@
   }
  ],
  "categories": {
-  "dispatch_operations": 206,
-  "tech_data": 157,
-  "warehouse_dock": 113,
-  "maintenance_technician": 220,
-  "other": 223,
-  "management": 456,
-  "brokerage_sales": 391,
-  "driving_cdl": 57
+  "maintenance_technician": 224,
+  "dispatch_operations": 218,
+  "management": 449,
+  "tech_data": 162,
+  "brokerage_sales": 387,
+  "other": 222,
+  "warehouse_dock": 109,
+  "driving_cdl": 54
  },
  "category_labels": {
   "driving_cdl": "Driving / CDL",
@@ -195,8 +195,8 @@
   "management": "Management",
   "other": "Other"
  },
- "cdl_jobs": 52,
- "remote_jobs": 263,
+ "cdl_jobs": 49,
+ "remote_jobs": 260,
  "feeds_failed": 2,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
