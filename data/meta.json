@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04T11:54:45+00:00",
- "total_jobs": 1839,
+ "updated_at": "2026-12-05T11:54:01+00:00",
+ "total_jobs": 1837,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -15,34 +15,28 @@
    "employer": "RXO",
    "segment": "broker / managed transportation",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 340,
-   "fetched": 340,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 260,
-   "duplicates_removed": 59,
-   "non_us_removed": 21
+   "carried_over": true
   },
   {
    "employer": "J.B. Hunt",
    "segment": "carrier / intermodal / brokerage",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 405,
-   "fetched": 405,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 355,
-   "duplicates_removed": 48,
-   "non_us_removed": 2
+   "carried_over": true
   },
   {
    "employer": "Werner Enterprises",
    "segment": "truckload carrier",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 117,
-   "fetched": 117,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 105,
-   "duplicates_removed": 12,
-   "non_us_removed": 0
+   "carried_over": true
   },
   {
    "employer": "Old Dominion Freight Line",
@@ -66,41 +60,43 @@
    "employer": "Triumph Financial",
    "segment": "freight payments / factoring",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 13,
-   "fetched": 13,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 13,
-   "duplicates_removed": 0,
-   "non_us_removed": 0
+   "carried_over": true
   },
   {
    "employer": "Uber Freight",
    "segment": "digital broker / freight tech",
    "ats": "greenhouse",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "listed": 64,
-   "carried_over": true
+   "ok": true,
+   "reported_total": 75,
+   "fetched": 75,
+   "listed": 56,
+   "duplicates_removed": 0,
+   "non_us_removed": 19
   },
   {
    "employer": "Flexport",
    "segment": "freight forwarder / freight tech",
    "ats": "greenhouse",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "listed": 83,
-   "carried_over": true
+   "ok": true,
+   "reported_total": 214,
+   "fetched": 214,
+   "listed": 87,
+   "duplicates_removed": 2,
+   "non_us_removed": 125
   },
   {
    "employer": "Motive",
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 190,
-   "fetched": 190,
-   "listed": 93,
+   "reported_total": 188,
+   "fetched": 188,
+   "listed": 92,
    "duplicates_removed": 4,
-   "non_us_removed": 93
+   "non_us_removed": 92
   },
   {
    "employer": "project44",
@@ -131,18 +127,18 @@
    "ok": true,
    "reported_total": 298,
    "fetched": 298,
-   "listed": 181,
-   "duplicates_removed": 16,
-   "non_us_removed": 101
+   "listed": 183,
+   "duplicates_removed": 17,
+   "non_us_removed": 98
   },
   {
    "employer": "Arrive Logistics",
    "segment": "broker",
    "ats": "lever",
    "ok": true,
-   "reported_total": 67,
-   "fetched": 67,
-   "listed": 62,
+   "reported_total": 68,
+   "fetched": 68,
+   "listed": 63,
    "duplicates_removed": 0,
    "non_us_removed": 5
   },
@@ -162,21 +158,21 @@
    "segment": "broker / shared truckload",
    "ats": "ashby",
    "ok": true,
-   "reported_total": 11,
-   "fetched": 11,
+   "reported_total": 10,
+   "fetched": 10,
    "listed": 0,
    "duplicates_removed": 0,
-   "non_us_removed": 11
+   "non_us_removed": 10
   }
  ],
  "categories": {
-  "other": 225,
-  "dispatch_operations": 220,
+  "management": 452,
+  "other": 222,
+  "tech_data": 163,
+  "dispatch_operations": 217,
   "driving_cdl": 55,
-  "tech_data": 161,
-  "brokerage_sales": 397,
+  "brokerage_sales": 395,
   "warehouse_dock": 108,
-  "management": 448,
   "maintenance_technician": 225
  },
  "category_labels": {
@@ -189,8 +185,8 @@
   "management": "Management",
   "other": "Other"
  },
- "cdl_jobs": 49,
- "remote_jobs": 257,
- "feeds_failed": 5,
+ "cdl_jobs": 50,
+ "remote_jobs": 258,
+ "feeds_failed": 7,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
