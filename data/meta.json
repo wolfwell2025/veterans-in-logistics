@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-05T11:54:01+00:00",
- "total_jobs": 1837,
+ "updated_at": "2026-12-06T11:45:32+00:00",
+ "total_jobs": 1844,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -15,10 +15,12 @@
    "employer": "RXO",
    "segment": "broker / managed transportation",
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "listed": 260,
-   "carried_over": true
+   "ok": true,
+   "reported_total": 351,
+   "fetched": 351,
+   "listed": 265,
+   "duplicates_removed": 62,
+   "non_us_removed": 24
   },
   {
    "employer": "J.B. Hunt",
@@ -60,10 +62,12 @@
    "employer": "Triumph Financial",
    "segment": "freight payments / factoring",
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "listed": 13,
-   "carried_over": true
+   "ok": true,
+   "reported_total": 15,
+   "fetched": 15,
+   "listed": 15,
+   "duplicates_removed": 0,
+   "non_us_removed": 0
   },
   {
    "employer": "Uber Freight",
@@ -125,11 +129,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 298,
-   "fetched": 298,
+   "reported_total": 291,
+   "fetched": 291,
    "listed": 183,
    "duplicates_removed": 17,
-   "non_us_removed": 98
+   "non_us_removed": 91
   },
   {
    "employer": "Arrive Logistics",
@@ -166,14 +170,14 @@
   }
  ],
  "categories": {
-  "management": 452,
+  "brokerage_sales": 398,
   "other": 222,
+  "management": 454,
+  "warehouse_dock": 109,
+  "dispatch_operations": 219,
   "tech_data": 163,
-  "dispatch_operations": 217,
   "driving_cdl": 55,
-  "brokerage_sales": 395,
-  "warehouse_dock": 108,
-  "maintenance_technician": 225
+  "maintenance_technician": 224
  },
  "category_labels": {
   "driving_cdl": "Driving / CDL",
@@ -187,6 +191,6 @@
  },
  "cdl_jobs": 50,
  "remote_jobs": 258,
- "feeds_failed": 7,
+ "feeds_failed": 5,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
