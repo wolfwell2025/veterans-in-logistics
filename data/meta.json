@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T11:47:38+00:00",
- "total_jobs": 1865,
+ "updated_at": "2026-12-10T11:53:40+00:00",
+ "total_jobs": 1866,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -15,12 +15,10 @@
    "employer": "RXO",
    "segment": "broker / managed transportation",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 343,
-   "fetched": 343,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 261,
-   "duplicates_removed": 60,
-   "non_us_removed": 22
+   "carried_over": true
   },
   {
    "employer": "J.B. Hunt",
@@ -72,11 +70,11 @@
    "segment": "digital broker / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 93,
-   "fetched": 93,
+   "reported_total": 94,
+   "fetched": 94,
    "listed": 66,
    "duplicates_removed": 0,
-   "non_us_removed": 27
+   "non_us_removed": 28
   },
   {
    "employer": "Flexport",
@@ -85,9 +83,9 @@
    "ok": true,
    "reported_total": 220,
    "fetched": 220,
-   "listed": 93,
+   "listed": 92,
    "duplicates_removed": 1,
-   "non_us_removed": 126
+   "non_us_removed": 127
   },
   {
    "employer": "Motive",
@@ -116,11 +114,11 @@
    "segment": "freight visibility tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 9,
-   "fetched": 9,
+   "reported_total": 10,
+   "fetched": 10,
    "listed": 6,
    "duplicates_removed": 0,
-   "non_us_removed": 3
+   "non_us_removed": 4
   },
   {
    "employer": "Samsara",
@@ -129,18 +127,18 @@
    "ok": true,
    "reported_total": 313,
    "fetched": 313,
-   "listed": 193,
+   "listed": 196,
    "duplicates_removed": 19,
-   "non_us_removed": 101
+   "non_us_removed": 98
   },
   {
    "employer": "Arrive Logistics",
    "segment": "broker",
    "ats": "lever",
    "ok": true,
-   "reported_total": 69,
-   "fetched": 69,
-   "listed": 64,
+   "reported_total": 68,
+   "fetched": 68,
+   "listed": 63,
    "duplicates_removed": 0,
    "non_us_removed": 5
   },
@@ -168,12 +166,12 @@
   }
  ],
  "categories": {
-  "other": 226,
-  "brokerage_sales": 399,
   "tech_data": 167,
-  "dispatch_operations": 222,
+  "dispatch_operations": 223,
+  "brokerage_sales": 403,
+  "other": 227,
   "warehouse_dock": 109,
-  "management": 464,
+  "management": 459,
   "maintenance_technician": 223,
   "driving_cdl": 55
  },
@@ -188,7 +186,7 @@
   "other": "Other"
  },
  "cdl_jobs": 50,
- "remote_jobs": 259,
- "feeds_failed": 6,
+ "remote_jobs": 262,
+ "feeds_failed": 7,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
