@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-13T11:49:04+00:00",
- "total_jobs": 1804,
+ "updated_at": "2026-12-14T11:54:31+00:00",
+ "total_jobs": 1800,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -15,23 +15,19 @@
    "employer": "RXO",
    "segment": "broker / managed transportation",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 323,
-   "fetched": 323,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 236,
-   "duplicates_removed": 56,
-   "non_us_removed": 31
+   "carried_over": true
   },
   {
    "employer": "J.B. Hunt",
    "segment": "carrier / intermodal / brokerage",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 386,
-   "fetched": 386,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 337,
-   "duplicates_removed": 45,
-   "non_us_removed": 4
+   "carried_over": true
   },
   {
    "employer": "Werner Enterprises",
@@ -49,22 +45,20 @@
    "segment": "LTL carrier",
    "ats": "workday",
    "ok": true,
-   "reported_total": 178,
-   "fetched": 178,
-   "listed": 174,
-   "duplicates_removed": 4,
+   "reported_total": 173,
+   "fetched": 173,
+   "listed": 170,
+   "duplicates_removed": 3,
    "non_us_removed": 0
   },
   {
    "employer": "Ryder",
    "segment": "fleet / dedicated / supply chain",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 446,
-   "fetched": 446,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 355,
-   "duplicates_removed": 21,
-   "non_us_removed": 70
+   "carried_over": true
   },
   {
    "employer": "Triumph Financial",
@@ -93,11 +87,11 @@
    "segment": "freight forwarder / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 227,
-   "fetched": 227,
+   "reported_total": 226,
+   "fetched": 226,
    "listed": 96,
    "duplicates_removed": 1,
-   "non_us_removed": 130
+   "non_us_removed": 129
   },
   {
    "employer": "Motive",
@@ -106,9 +100,9 @@
    "ok": true,
    "reported_total": 180,
    "fetched": 180,
-   "listed": 85,
+   "listed": 84,
    "duplicates_removed": 4,
-   "non_us_removed": 91
+   "non_us_removed": 92
   },
   {
    "employer": "project44",
@@ -126,22 +120,22 @@
    "segment": "freight visibility tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 12,
-   "fetched": 12,
+   "reported_total": 11,
+   "fetched": 11,
    "listed": 8,
    "duplicates_removed": 0,
-   "non_us_removed": 4
+   "non_us_removed": 3
   },
   {
    "employer": "Samsara",
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 315,
-   "fetched": 315,
-   "listed": 197,
+   "reported_total": 317,
+   "fetched": 317,
+   "listed": 198,
    "duplicates_removed": 19,
-   "non_us_removed": 99
+   "non_us_removed": 100
   },
   {
    "employer": "Arrive Logistics",
@@ -178,14 +172,14 @@
   }
  ],
  "categories": {
-  "other": 210,
-  "tech_data": 163,
-  "brokerage_sales": 388,
+  "other": 209,
+  "tech_data": 164,
+  "brokerage_sales": 387,
   "management": 449,
   "maintenance_technician": 221,
-  "dispatch_operations": 206,
+  "dispatch_operations": 205,
   "warehouse_dock": 108,
-  "driving_cdl": 59
+  "driving_cdl": 57
  },
  "category_labels": {
   "driving_cdl": "Driving / CDL",
@@ -197,8 +191,8 @@
   "management": "Management",
   "other": "Other"
  },
- "cdl_jobs": 55,
- "remote_jobs": 263,
- "feeds_failed": 1,
+ "cdl_jobs": 53,
+ "remote_jobs": 264,
+ "feeds_failed": 4,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
