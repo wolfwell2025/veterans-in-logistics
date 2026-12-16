@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-15T11:50:53+00:00",
- "total_jobs": 1800,
+ "updated_at": "2026-12-16T11:55:10+00:00",
+ "total_jobs": 1798,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -42,10 +42,12 @@
    "employer": "Old Dominion Freight Line",
    "segment": "LTL carrier",
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "listed": 170,
-   "carried_over": true
+   "ok": true,
+   "reported_total": 173,
+   "fetched": 173,
+   "listed": 169,
+   "duplicates_removed": 4,
+   "non_us_removed": 0
   },
   {
    "employer": "Ryder",
@@ -60,19 +62,21 @@
    "employer": "Triumph Financial",
    "segment": "freight payments / factoring",
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "reported_total": 17,
+   "fetched": 17,
    "listed": 17,
-   "carried_over": true
+   "duplicates_removed": 0,
+   "non_us_removed": 0
   },
   {
    "employer": "Uber Freight",
    "segment": "digital broker / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 95,
-   "fetched": 95,
-   "listed": 65,
+   "reported_total": 97,
+   "fetched": 97,
+   "listed": 67,
    "duplicates_removed": 0,
    "non_us_removed": 30
   },
@@ -81,33 +85,33 @@
    "segment": "freight forwarder / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 226,
-   "fetched": 226,
-   "listed": 97,
+   "reported_total": 228,
+   "fetched": 228,
+   "listed": 98,
    "duplicates_removed": 1,
-   "non_us_removed": 128
+   "non_us_removed": 129
   },
   {
    "employer": "Motive",
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 182,
-   "fetched": 182,
-   "listed": 84,
+   "reported_total": 178,
+   "fetched": 178,
+   "listed": 83,
    "duplicates_removed": 4,
-   "non_us_removed": 94
+   "non_us_removed": 91
   },
   {
    "employer": "project44",
    "segment": "freight visibility tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 11,
-   "fetched": 11,
+   "reported_total": 10,
+   "fetched": 10,
    "listed": 5,
    "duplicates_removed": 0,
-   "non_us_removed": 6
+   "non_us_removed": 5
   },
   {
    "employer": "FourKites",
@@ -125,11 +129,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 316,
-   "fetched": 316,
-   "listed": 198,
-   "duplicates_removed": 19,
-   "non_us_removed": 99
+   "reported_total": 306,
+   "fetched": 306,
+   "listed": 196,
+   "duplicates_removed": 14,
+   "non_us_removed": 96
   },
   {
    "employer": "Arrive Logistics",
@@ -147,9 +151,9 @@
    "segment": "digital broker / freight tech",
    "ats": "lever",
    "ok": true,
-   "reported_total": 18,
-   "fetched": 18,
-   "listed": 11,
+   "reported_total": 17,
+   "fetched": 17,
+   "listed": 10,
    "duplicates_removed": 0,
    "non_us_removed": 7
   },
@@ -166,14 +170,14 @@
   }
  ],
  "categories": {
-  "other": 209,
-  "tech_data": 164,
+  "other": 206,
+  "driving_cdl": 55,
+  "dispatch_operations": 207,
+  "brokerage_sales": 386,
+  "warehouse_dock": 111,
+  "tech_data": 163,
   "management": 449,
-  "brokerage_sales": 387,
-  "maintenance_technician": 221,
-  "dispatch_operations": 205,
-  "warehouse_dock": 108,
-  "driving_cdl": 57
+  "maintenance_technician": 221
  },
  "category_labels": {
   "driving_cdl": "Driving / CDL",
@@ -185,8 +189,8 @@
   "management": "Management",
   "other": "Other"
  },
- "cdl_jobs": 53,
- "remote_jobs": 266,
- "feeds_failed": 7,
+ "cdl_jobs": 50,
+ "remote_jobs": 267,
+ "feeds_failed": 5,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
