@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-17T11:51:49+00:00",
- "total_jobs": 1801,
+ "updated_at": "2026-12-18T11:45:46+00:00",
+ "total_jobs": 1808,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -15,10 +15,12 @@
    "employer": "RXO",
    "segment": "broker / managed transportation",
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "listed": 236,
-   "carried_over": true
+   "ok": true,
+   "reported_total": 339,
+   "fetched": 339,
+   "listed": 242,
+   "duplicates_removed": 64,
+   "non_us_removed": 33
   },
   {
    "employer": "J.B. Hunt",
@@ -70,42 +72,42 @@
    "segment": "digital broker / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 94,
-   "fetched": 94,
+   "reported_total": 93,
+   "fetched": 93,
    "listed": 65,
    "duplicates_removed": 0,
-   "non_us_removed": 29
+   "non_us_removed": 28
   },
   {
    "employer": "Flexport",
    "segment": "freight forwarder / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 229,
-   "fetched": 229,
+   "reported_total": 230,
+   "fetched": 230,
    "listed": 100,
    "duplicates_removed": 1,
-   "non_us_removed": 128
+   "non_us_removed": 129
   },
   {
    "employer": "Motive",
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 178,
-   "fetched": 178,
-   "listed": 84,
+   "reported_total": 182,
+   "fetched": 182,
+   "listed": 85,
    "duplicates_removed": 4,
-   "non_us_removed": 90
+   "non_us_removed": 93
   },
   {
    "employer": "project44",
    "segment": "freight visibility tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 10,
-   "fetched": 10,
-   "listed": 5,
+   "reported_total": 9,
+   "fetched": 9,
+   "listed": 4,
    "duplicates_removed": 0,
    "non_us_removed": 5
   },
@@ -125,11 +127,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 301,
-   "fetched": 301,
-   "listed": 196,
+   "reported_total": 310,
+   "fetched": 310,
+   "listed": 197,
    "duplicates_removed": 14,
-   "non_us_removed": 91
+   "non_us_removed": 99
   },
   {
    "employer": "Arrive Logistics",
@@ -166,14 +168,14 @@
   }
  ],
  "categories": {
-  "tech_data": 169,
-  "management": 447,
+  "dispatch_operations": 210,
+  "other": 208,
+  "maintenance_technician": 221,
   "brokerage_sales": 388,
-  "other": 205,
-  "dispatch_operations": 206,
-  "warehouse_dock": 111,
-  "driving_cdl": 54,
-  "maintenance_technician": 221
+  "tech_data": 169,
+  "management": 448,
+  "warehouse_dock": 110,
+  "driving_cdl": 54
  },
  "category_labels": {
   "driving_cdl": "Driving / CDL",
@@ -186,7 +188,7 @@
   "other": "Other"
  },
  "cdl_jobs": 50,
- "remote_jobs": 268,
- "feeds_failed": 7,
+ "remote_jobs": 270,
+ "feeds_failed": 6,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
