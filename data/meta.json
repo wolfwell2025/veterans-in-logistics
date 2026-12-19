@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T11:45:46+00:00",
- "total_jobs": 1808,
+ "updated_at": "2026-12-19T11:50:25+00:00",
+ "total_jobs": 1812,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -15,12 +15,10 @@
    "employer": "RXO",
    "segment": "broker / managed transportation",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 339,
-   "fetched": 339,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 242,
-   "duplicates_removed": 64,
-   "non_us_removed": 33
+   "carried_over": true
   },
   {
    "employer": "J.B. Hunt",
@@ -35,10 +33,12 @@
    "employer": "Werner Enterprises",
    "segment": "truckload carrier",
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "listed": 105,
-   "carried_over": true
+   "ok": true,
+   "reported_total": 115,
+   "fetched": 115,
+   "listed": 107,
+   "duplicates_removed": 8,
+   "non_us_removed": 0
   },
   {
    "employer": "Old Dominion Freight Line",
@@ -62,19 +62,21 @@
    "employer": "Triumph Financial",
    "segment": "freight payments / factoring",
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "listed": 17,
-   "carried_over": true
+   "ok": true,
+   "reported_total": 19,
+   "fetched": 19,
+   "listed": 19,
+   "duplicates_removed": 0,
+   "non_us_removed": 0
   },
   {
    "employer": "Uber Freight",
    "segment": "digital broker / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 93,
-   "fetched": 93,
-   "listed": 65,
+   "reported_total": 92,
+   "fetched": 92,
+   "listed": 64,
    "duplicates_removed": 0,
    "non_us_removed": 28
   },
@@ -83,20 +85,20 @@
    "segment": "freight forwarder / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 230,
-   "fetched": 230,
+   "reported_total": 226,
+   "fetched": 226,
    "listed": 100,
    "duplicates_removed": 1,
-   "non_us_removed": 129
+   "non_us_removed": 125
   },
   {
    "employer": "Motive",
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 182,
-   "fetched": 182,
-   "listed": 85,
+   "reported_total": 183,
+   "fetched": 183,
+   "listed": 86,
    "duplicates_removed": 4,
    "non_us_removed": 93
   },
@@ -105,9 +107,9 @@
    "segment": "freight visibility tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 9,
-   "fetched": 9,
-   "listed": 4,
+   "reported_total": 8,
+   "fetched": 8,
+   "listed": 3,
    "duplicates_removed": 0,
    "non_us_removed": 5
   },
@@ -116,20 +118,20 @@
    "segment": "freight visibility tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 12,
-   "fetched": 12,
+   "reported_total": 13,
+   "fetched": 13,
    "listed": 9,
    "duplicates_removed": 0,
-   "non_us_removed": 3
+   "non_us_removed": 4
   },
   {
    "employer": "Samsara",
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 310,
-   "fetched": 310,
-   "listed": 197,
+   "reported_total": 312,
+   "fetched": 312,
+   "listed": 199,
    "duplicates_removed": 14,
    "non_us_removed": 99
   },
@@ -149,9 +151,9 @@
    "segment": "digital broker / freight tech",
    "ats": "lever",
    "ok": true,
-   "reported_total": 18,
-   "fetched": 18,
-   "listed": 11,
+   "reported_total": 17,
+   "fetched": 17,
+   "listed": 10,
    "duplicates_removed": 0,
    "non_us_removed": 7
   },
@@ -168,13 +170,13 @@
   }
  ],
  "categories": {
-  "dispatch_operations": 210,
-  "other": 208,
+  "management": 451,
+  "dispatch_operations": 211,
+  "other": 204,
+  "brokerage_sales": 390,
+  "warehouse_dock": 113,
+  "tech_data": 168,
   "maintenance_technician": 221,
-  "brokerage_sales": 388,
-  "tech_data": 169,
-  "management": 448,
-  "warehouse_dock": 110,
   "driving_cdl": 54
  },
  "category_labels": {
@@ -188,7 +190,7 @@
   "other": "Other"
  },
  "cdl_jobs": 50,
- "remote_jobs": 270,
- "feeds_failed": 6,
+ "remote_jobs": 273,
+ "feeds_failed": 5,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
