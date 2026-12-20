@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T11:50:25+00:00",
+ "updated_at": "2026-12-20T11:50:37+00:00",
  "total_jobs": 1812,
  "employers": [
   {
@@ -33,12 +33,10 @@
    "employer": "Werner Enterprises",
    "segment": "truckload carrier",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 115,
-   "fetched": 115,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 107,
-   "duplicates_removed": 8,
-   "non_us_removed": 0
+   "carried_over": true
   },
   {
    "employer": "Old Dominion Freight Line",
@@ -62,12 +60,10 @@
    "employer": "Triumph Financial",
    "segment": "freight payments / factoring",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 19,
-   "fetched": 19,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 19,
-   "duplicates_removed": 0,
-   "non_us_removed": 0
+   "carried_over": true
   },
   {
    "employer": "Uber Freight",
@@ -191,6 +187,6 @@
  },
  "cdl_jobs": 50,
  "remote_jobs": 273,
- "feeds_failed": 5,
+ "feeds_failed": 7,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
