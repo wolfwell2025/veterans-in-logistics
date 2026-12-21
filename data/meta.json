@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-20T11:50:37+00:00",
- "total_jobs": 1812,
+ "updated_at": "2026-12-21T11:54:18+00:00",
+ "total_jobs": 1811,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -70,9 +70,9 @@
    "segment": "digital broker / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 92,
-   "fetched": 92,
-   "listed": 64,
+   "reported_total": 91,
+   "fetched": 91,
+   "listed": 63,
    "duplicates_removed": 0,
    "non_us_removed": 28
   },
@@ -81,11 +81,11 @@
    "segment": "freight forwarder / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 226,
-   "fetched": 226,
+   "reported_total": 225,
+   "fetched": 225,
    "listed": 100,
    "duplicates_removed": 1,
-   "non_us_removed": 125
+   "non_us_removed": 124
   },
   {
    "employer": "Motive",
@@ -125,11 +125,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 312,
-   "fetched": 312,
+   "reported_total": 308,
+   "fetched": 308,
    "listed": 199,
    "duplicates_removed": 14,
-   "non_us_removed": 99
+   "non_us_removed": 95
   },
   {
    "employer": "Arrive Logistics",
@@ -167,7 +167,7 @@
  ],
  "categories": {
   "management": 451,
-  "dispatch_operations": 211,
+  "dispatch_operations": 210,
   "other": 204,
   "brokerage_sales": 390,
   "warehouse_dock": 113,
