@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-22T11:53:17+00:00",
- "total_jobs": 1816,
+ "updated_at": "2026-12-23T11:45:35+00:00",
+ "total_jobs": 1812,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -33,12 +33,10 @@
    "employer": "Werner Enterprises",
    "segment": "truckload carrier",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 113,
-   "fetched": 113,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 106,
-   "duplicates_removed": 7,
-   "non_us_removed": 0
+   "carried_over": true
   },
   {
    "employer": "Old Dominion Freight Line",
@@ -72,9 +70,9 @@
    "segment": "digital broker / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 94,
-   "fetched": 94,
-   "listed": 64,
+   "reported_total": 91,
+   "fetched": 91,
+   "listed": 61,
    "duplicates_removed": 0,
    "non_us_removed": 30
   },
@@ -83,22 +81,22 @@
    "segment": "freight forwarder / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 227,
-   "fetched": 227,
+   "reported_total": 226,
+   "fetched": 226,
    "listed": 100,
    "duplicates_removed": 1,
-   "non_us_removed": 126
+   "non_us_removed": 125
   },
   {
    "employer": "Motive",
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 184,
-   "fetched": 184,
-   "listed": 85,
+   "reported_total": 185,
+   "fetched": 185,
+   "listed": 83,
    "duplicates_removed": 4,
-   "non_us_removed": 95
+   "non_us_removed": 98
   },
   {
    "employer": "project44",
@@ -127,11 +125,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 318,
-   "fetched": 318,
-   "listed": 206,
+   "reported_total": 310,
+   "fetched": 310,
+   "listed": 205,
    "duplicates_removed": 14,
-   "non_us_removed": 98
+   "non_us_removed": 91
   },
   {
    "employer": "Arrive Logistics",
@@ -149,11 +147,11 @@
    "segment": "digital broker / freight tech",
    "ats": "lever",
    "ok": true,
-   "reported_total": 19,
-   "fetched": 19,
-   "listed": 9,
+   "reported_total": 20,
+   "fetched": 20,
+   "listed": 11,
    "duplicates_removed": 0,
-   "non_us_removed": 10
+   "non_us_removed": 9
   },
   {
    "employer": "Flock Freight",
@@ -168,12 +166,12 @@
   }
  ],
  "categories": {
-  "management": 452,
-  "other": 205,
-  "dispatch_operations": 210,
-  "tech_data": 169,
+  "dispatch_operations": 209,
+  "tech_data": 170,
+  "management": 451,
+  "other": 203,
   "brokerage_sales": 392,
-  "warehouse_dock": 113,
+  "warehouse_dock": 112,
   "maintenance_technician": 221,
   "driving_cdl": 54
  },
@@ -188,7 +186,7 @@
   "other": "Other"
  },
  "cdl_jobs": 50,
- "remote_jobs": 277,
- "feeds_failed": 6,
+ "remote_jobs": 274,
+ "feeds_failed": 7,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
