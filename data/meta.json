@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T11:45:35+00:00",
+ "updated_at": "2026-12-24T11:54:52+00:00",
  "total_jobs": 1812,
  "employers": [
   {
@@ -15,10 +15,12 @@
    "employer": "RXO",
    "segment": "broker / managed transportation",
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "listed": 242,
-   "carried_over": true
+   "ok": true,
+   "reported_total": 334,
+   "fetched": 334,
+   "listed": 240,
+   "duplicates_removed": 65,
+   "non_us_removed": 29
   },
   {
    "employer": "J.B. Hunt",
@@ -70,33 +72,33 @@
    "segment": "digital broker / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 91,
-   "fetched": 91,
-   "listed": 61,
+   "reported_total": 89,
+   "fetched": 89,
+   "listed": 60,
    "duplicates_removed": 0,
-   "non_us_removed": 30
+   "non_us_removed": 29
   },
   {
    "employer": "Flexport",
    "segment": "freight forwarder / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 226,
-   "fetched": 226,
-   "listed": 100,
-   "duplicates_removed": 1,
-   "non_us_removed": 125
+   "reported_total": 230,
+   "fetched": 230,
+   "listed": 102,
+   "duplicates_removed": 0,
+   "non_us_removed": 128
   },
   {
    "employer": "Motive",
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 185,
-   "fetched": 185,
+   "reported_total": 187,
+   "fetched": 187,
    "listed": 83,
    "duplicates_removed": 4,
-   "non_us_removed": 98
+   "non_us_removed": 100
   },
   {
    "employer": "project44",
@@ -125,11 +127,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 310,
-   "fetched": 310,
-   "listed": 205,
+   "reported_total": 316,
+   "fetched": 316,
+   "listed": 206,
    "duplicates_removed": 14,
-   "non_us_removed": 91
+   "non_us_removed": 96
   },
   {
    "employer": "Arrive Logistics",
@@ -166,13 +168,13 @@
   }
  ],
  "categories": {
-  "dispatch_operations": 209,
-  "tech_data": 170,
-  "management": 451,
-  "other": 203,
-  "brokerage_sales": 392,
-  "warehouse_dock": 112,
-  "maintenance_technician": 221,
+  "management": 448,
+  "tech_data": 169,
+  "dispatch_operations": 210,
+  "other": 202,
+  "warehouse_dock": 113,
+  "brokerage_sales": 394,
+  "maintenance_technician": 222,
   "driving_cdl": 54
  },
  "category_labels": {
@@ -186,7 +188,7 @@
   "other": "Other"
  },
  "cdl_jobs": 50,
- "remote_jobs": 274,
- "feeds_failed": 7,
+ "remote_jobs": 275,
+ "feeds_failed": 6,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
