@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T11:54:52+00:00",
- "total_jobs": 1812,
+ "updated_at": "2026-12-25T11:51:06+00:00",
+ "total_jobs": 1811,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -15,12 +15,10 @@
    "employer": "RXO",
    "segment": "broker / managed transportation",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 334,
-   "fetched": 334,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 240,
-   "duplicates_removed": 65,
-   "non_us_removed": 29
+   "carried_over": true
   },
   {
    "employer": "J.B. Hunt",
@@ -62,32 +60,34 @@
    "employer": "Triumph Financial",
    "segment": "freight payments / factoring",
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
-   "listed": 19,
-   "carried_over": true
+   "ok": true,
+   "reported_total": 18,
+   "fetched": 18,
+   "listed": 18,
+   "duplicates_removed": 0,
+   "non_us_removed": 0
   },
   {
    "employer": "Uber Freight",
    "segment": "digital broker / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 89,
-   "fetched": 89,
+   "reported_total": 88,
+   "fetched": 88,
    "listed": 60,
    "duplicates_removed": 0,
-   "non_us_removed": 29
+   "non_us_removed": 28
   },
   {
    "employer": "Flexport",
    "segment": "freight forwarder / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 230,
-   "fetched": 230,
+   "reported_total": 231,
+   "fetched": 231,
    "listed": 102,
    "duplicates_removed": 0,
-   "non_us_removed": 128
+   "non_us_removed": 129
   },
   {
    "employer": "Motive",
@@ -127,11 +127,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 316,
-   "fetched": 316,
+   "reported_total": 308,
+   "fetched": 308,
    "listed": 206,
    "duplicates_removed": 14,
-   "non_us_removed": 96
+   "non_us_removed": 88
   },
   {
    "employer": "Arrive Logistics",
@@ -169,7 +169,7 @@
  ],
  "categories": {
   "management": 448,
-  "tech_data": 169,
+  "tech_data": 168,
   "dispatch_operations": 210,
   "other": 202,
   "warehouse_dock": 113,
