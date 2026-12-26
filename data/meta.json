@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25T11:51:06+00:00",
- "total_jobs": 1811,
+ "updated_at": "2026-12-26T11:53:17+00:00",
+ "total_jobs": 1812,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -60,12 +60,10 @@
    "employer": "Triumph Financial",
    "segment": "freight payments / factoring",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 18,
-   "fetched": 18,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 18,
-   "duplicates_removed": 0,
-   "non_us_removed": 0
+   "carried_over": true
   },
   {
    "employer": "Uber Freight",
@@ -83,9 +81,9 @@
    "segment": "freight forwarder / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 231,
-   "fetched": 231,
-   "listed": 102,
+   "reported_total": 232,
+   "fetched": 232,
+   "listed": 103,
    "duplicates_removed": 0,
    "non_us_removed": 129
   },
@@ -94,11 +92,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 187,
-   "fetched": 187,
+   "reported_total": 186,
+   "fetched": 186,
    "listed": 83,
    "duplicates_removed": 4,
-   "non_us_removed": 100
+   "non_us_removed": 99
   },
   {
    "employer": "project44",
@@ -127,11 +125,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 308,
-   "fetched": 308,
+   "reported_total": 311,
+   "fetched": 311,
    "listed": 206,
    "duplicates_removed": 14,
-   "non_us_removed": 88
+   "non_us_removed": 91
   },
   {
    "employer": "Arrive Logistics",
@@ -168,12 +166,12 @@
   }
  ],
  "categories": {
+  "brokerage_sales": 395,
   "management": 448,
   "tech_data": 168,
   "dispatch_operations": 210,
   "other": 202,
   "warehouse_dock": 113,
-  "brokerage_sales": 394,
   "maintenance_technician": 222,
   "driving_cdl": 54
  },
@@ -189,6 +187,6 @@
  },
  "cdl_jobs": 50,
  "remote_jobs": 275,
- "feeds_failed": 6,
+ "feeds_failed": 7,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
