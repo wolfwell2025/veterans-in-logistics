@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-26T11:53:17+00:00",
- "total_jobs": 1812,
+ "updated_at": "2026-12-27T11:51:03+00:00",
+ "total_jobs": 1819,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -60,10 +60,12 @@
    "employer": "Triumph Financial",
    "segment": "freight payments / factoring",
    "ats": "workday",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
+   "ok": true,
+   "reported_total": 18,
+   "fetched": 18,
    "listed": 18,
-   "carried_over": true
+   "duplicates_removed": 0,
+   "non_us_removed": 0
   },
   {
    "employer": "Uber Freight",
@@ -125,11 +127,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 311,
-   "fetched": 311,
-   "listed": 206,
+   "reported_total": 320,
+   "fetched": 320,
+   "listed": 213,
    "duplicates_removed": 14,
-   "non_us_removed": 91
+   "non_us_removed": 93
   },
   {
    "employer": "Arrive Logistics",
@@ -166,13 +168,13 @@
   }
  ],
  "categories": {
-  "brokerage_sales": 395,
+  "brokerage_sales": 396,
   "management": 448,
   "tech_data": 168,
   "dispatch_operations": 210,
-  "other": 202,
+  "other": 203,
   "warehouse_dock": 113,
-  "maintenance_technician": 222,
+  "maintenance_technician": 227,
   "driving_cdl": 54
  },
  "category_labels": {
@@ -186,7 +188,7 @@
   "other": "Other"
  },
  "cdl_jobs": 50,
- "remote_jobs": 275,
- "feeds_failed": 7,
+ "remote_jobs": 281,
+ "feeds_failed": 6,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
