@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T11:51:03+00:00",
- "total_jobs": 1819,
+ "updated_at": "2026-12-28T11:54:28+00:00",
+ "total_jobs": 1817,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -60,21 +60,19 @@
    "employer": "Triumph Financial",
    "segment": "freight payments / factoring",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 18,
-   "fetched": 18,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 18,
-   "duplicates_removed": 0,
-   "non_us_removed": 0
+   "carried_over": true
   },
   {
    "employer": "Uber Freight",
    "segment": "digital broker / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 88,
-   "fetched": 88,
-   "listed": 60,
+   "reported_total": 86,
+   "fetched": 86,
+   "listed": 58,
    "duplicates_removed": 0,
    "non_us_removed": 28
   },
@@ -83,22 +81,22 @@
    "segment": "freight forwarder / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 232,
-   "fetched": 232,
+   "reported_total": 233,
+   "fetched": 233,
    "listed": 103,
    "duplicates_removed": 0,
-   "non_us_removed": 129
+   "non_us_removed": 130
   },
   {
    "employer": "Motive",
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 186,
-   "fetched": 186,
+   "reported_total": 187,
+   "fetched": 187,
    "listed": 83,
    "duplicates_removed": 4,
-   "non_us_removed": 99
+   "non_us_removed": 100
   },
   {
    "employer": "project44",
@@ -127,11 +125,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 320,
-   "fetched": 320,
+   "reported_total": 321,
+   "fetched": 321,
    "listed": 213,
    "duplicates_removed": 14,
-   "non_us_removed": 93
+   "non_us_removed": 94
   },
   {
    "employer": "Arrive Logistics",
@@ -170,7 +168,7 @@
  "categories": {
   "brokerage_sales": 396,
   "management": 448,
-  "tech_data": 168,
+  "tech_data": 166,
   "dispatch_operations": 210,
   "other": 203,
   "warehouse_dock": 113,
@@ -189,6 +187,6 @@
  },
  "cdl_jobs": 50,
  "remote_jobs": 281,
- "feeds_failed": 6,
+ "feeds_failed": 7,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
