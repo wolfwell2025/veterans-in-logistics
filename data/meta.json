@@ -1,61 +1,51 @@
 {
- "updated_at": "2026-12-29T11:46:01+00:00",
- "total_jobs": 1724,
+ "updated_at": "2026-12-30T11:54:38+00:00",
+ "total_jobs": 1721,
  "employers": [
   {
    "employer": "C.H. Robinson",
    "segment": "3PL / broker",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 102,
-   "fetched": 102,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 56,
-   "duplicates_removed": 0,
-   "non_us_removed": 46
+   "carried_over": true
   },
   {
    "employer": "RXO",
    "segment": "broker / managed transportation",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 332,
-   "fetched": 332,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 237,
-   "duplicates_removed": 67,
-   "non_us_removed": 28
+   "carried_over": true
   },
   {
    "employer": "J.B. Hunt",
    "segment": "carrier / intermodal / brokerage",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 367,
-   "fetched": 367,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 323,
-   "duplicates_removed": 39,
-   "non_us_removed": 5
+   "carried_over": true
   },
   {
    "employer": "Werner Enterprises",
    "segment": "truckload carrier",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 110,
-   "fetched": 110,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 101,
-   "duplicates_removed": 9,
-   "non_us_removed": 0
+   "carried_over": true
   },
   {
    "employer": "Old Dominion Freight Line",
    "segment": "LTL carrier",
    "ats": "workday",
-   "ok": true,
-   "reported_total": 163,
-   "fetched": 163,
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 159,
-   "duplicates_removed": 4,
-   "non_us_removed": 0
+   "carried_over": true
   },
   {
    "employer": "Ryder",
@@ -71,9 +61,9 @@
    "segment": "freight payments / factoring",
    "ats": "workday",
    "ok": true,
-   "reported_total": 17,
-   "fetched": 17,
-   "listed": 17,
+   "reported_total": 15,
+   "fetched": 15,
+   "listed": 15,
    "duplicates_removed": 0,
    "non_us_removed": 0
   },
@@ -82,33 +72,33 @@
    "segment": "digital broker / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 83,
-   "fetched": 83,
+   "reported_total": 86,
+   "fetched": 86,
    "listed": 57,
    "duplicates_removed": 0,
-   "non_us_removed": 26
+   "non_us_removed": 29
   },
   {
    "employer": "Flexport",
    "segment": "freight forwarder / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 235,
-   "fetched": 235,
+   "reported_total": 234,
+   "fetched": 234,
    "listed": 103,
    "duplicates_removed": 0,
-   "non_us_removed": 132
+   "non_us_removed": 131
   },
   {
    "employer": "Motive",
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 188,
-   "fetched": 188,
-   "listed": 84,
+   "reported_total": 187,
+   "fetched": 187,
+   "listed": 86,
    "duplicates_removed": 4,
-   "non_us_removed": 100
+   "non_us_removed": 97
   },
   {
    "employer": "project44",
@@ -126,20 +116,20 @@
    "segment": "freight visibility tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 14,
-   "fetched": 14,
+   "reported_total": 13,
+   "fetched": 13,
    "listed": 10,
    "duplicates_removed": 0,
-   "non_us_removed": 4
+   "non_us_removed": 3
   },
   {
    "employer": "Samsara",
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 317,
-   "fetched": 317,
-   "listed": 209,
+   "reported_total": 314,
+   "fetched": 314,
+   "listed": 206,
    "duplicates_removed": 14,
    "non_us_removed": 94
   },
@@ -179,13 +169,13 @@
  ],
  "categories": {
   "management": 432,
-  "other": 182,
+  "other": 181,
   "dispatch_operations": 207,
-  "brokerage_sales": 361,
+  "brokerage_sales": 360,
   "warehouse_dock": 116,
   "driving_cdl": 51,
   "maintenance_technician": 218,
-  "tech_data": 157
+  "tech_data": 156
  },
  "category_labels": {
   "driving_cdl": "Driving / CDL",
@@ -198,7 +188,7 @@
   "other": "Other"
  },
  "cdl_jobs": 48,
- "remote_jobs": 275,
- "feeds_failed": 1,
+ "remote_jobs": 274,
+ "feeds_failed": 6,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
