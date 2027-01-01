@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-31T11:47:11+00:00",
- "total_jobs": 1723,
+ "updated_at": "2027-01-01T11:52:19+00:00",
+ "total_jobs": 1726,
  "employers": [
   {
    "employer": "C.H. Robinson",
@@ -61,7 +61,7 @@
    "segment": "freight payments / factoring",
    "ats": "workday",
    "ok": false,
-   "error": "HTTP Error 429: Too Many Requests",
+   "error": "Remote end closed connection without response",
    "listed": 15,
    "carried_over": true
   },
@@ -70,9 +70,9 @@
    "segment": "digital broker / freight tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 88,
-   "fetched": 88,
-   "listed": 59,
+   "reported_total": 89,
+   "fetched": 89,
+   "listed": 60,
    "duplicates_removed": 0,
    "non_us_removed": 29
   },
@@ -92,11 +92,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 183,
-   "fetched": 183,
-   "listed": 86,
+   "reported_total": 182,
+   "fetched": 182,
+   "listed": 87,
    "duplicates_removed": 4,
-   "non_us_removed": 93
+   "non_us_removed": 91
   },
   {
    "employer": "project44",
@@ -125,11 +125,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 307,
-   "fetched": 307,
-   "listed": 205,
+   "reported_total": 304,
+   "fetched": 304,
+   "listed": 206,
    "duplicates_removed": 13,
-   "non_us_removed": 89
+   "non_us_removed": 85
   },
   {
    "employer": "Arrive Logistics",
@@ -166,14 +166,14 @@
   }
  ],
  "categories": {
+  "dispatch_operations": 209,
   "other": 184,
   "management": 431,
-  "dispatch_operations": 208,
-  "brokerage_sales": 360,
+  "brokerage_sales": 361,
   "warehouse_dock": 116,
   "driving_cdl": 51,
   "maintenance_technician": 218,
-  "tech_data": 155
+  "tech_data": 156
  },
  "category_labels": {
   "driving_cdl": "Driving / CDL",
@@ -186,7 +186,7 @@
   "other": "Other"
  },
  "cdl_jobs": 48,
- "remote_jobs": 273,
+ "remote_jobs": 274,
  "feeds_failed": 7,
  "source_note": "Public job-posting feeds from each employer's own careers site. Apply links go to the employer."
 }
