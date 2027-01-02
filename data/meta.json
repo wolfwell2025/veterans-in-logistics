@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T11:52:19+00:00",
+ "updated_at": "2027-01-02T11:50:03+00:00",
  "total_jobs": 1726,
  "employers": [
   {
@@ -61,7 +61,7 @@
    "segment": "freight payments / factoring",
    "ats": "workday",
    "ok": false,
-   "error": "Remote end closed connection without response",
+   "error": "HTTP Error 429: Too Many Requests",
    "listed": 15,
    "carried_over": true
   },
@@ -125,11 +125,11 @@
    "segment": "fleet tech",
    "ats": "greenhouse",
    "ok": true,
-   "reported_total": 304,
-   "fetched": 304,
+   "reported_total": 311,
+   "fetched": 311,
    "listed": 206,
    "duplicates_removed": 13,
-   "non_us_removed": 85
+   "non_us_removed": 92
   },
   {
    "employer": "Arrive Logistics",
